@@ -1,0 +1,67 @@
+{
+ "checkpoint": "checkpoints/discrete.pt",
+ "frames": 92506,
+ "fit": {
+  "dx": {
+   "share_of_frames": 0.302456056904417,
+   "sign_right": 0.989492119089317,
+   "mean_abs_prediction": 0.9651279449462891
+  },
+  "dy": {
+   "share_of_frames": 0.31167708040559533,
+   "sign_right": 0.9902192008879024,
+   "mean_abs_prediction": 0.9651147127151489
+  },
+  "dz": {
+   "share_of_frames": 0.5457808142174562,
+   "sign_right": 0.9967120900015846,
+   "mean_abs_prediction": 0.963827908039093
+  },
+  "dyaw": {
+   "share_of_frames": 0.0342464272587724,
+   "sign_right": 0.9779040404040404,
+   "mean_abs_prediction": 0.9524757266044617
+  },
+  "grip": {
+   "share_of_frames": 1.0,
+   "sign_right": 0.9793959310747411,
+   "mean_abs_prediction": 1.0
+  }
+ },
+ "probe_gate": {
+  "frames": 6945,
+  "held_out_accuracy": 0.9775686860084534,
+  "majority_rate": 0.5535455942153931
+ },
+ "probe_direction": {
+  "frames": 3158,
+  "held_out_accuracy": 0.9918962717056274,
+  "majority_rate": 0.5786061584949493
+ },
+ "release": {
+  "place": {
+   "frames": 378,
+   "argmax_opens": 0.1402116402116402,
+   "mean_opens": 0.13756613756613756,
+   "sample_opens": 0.3027163613858638
+  },
+  "relative": {
+   "frames": 372,
+   "argmax_opens": 0.09408602150537634,
+   "mean_opens": 0.09408602150537634,
+   "sample_opens": 0.21026788137149646
+  },
+  "stack": {
+   "frames": 372,
+   "argmax_opens": 0.4220430107526882,
+   "mean_opens": 0.40860215053763443,
+   "sample_opens": 0.4529458351517146
+  }
+ },
+ "holding": {
+  "frames": 45288,
+  "mean_p_open": 0.01382860541343689,
+  "p_open_99th_percentile": 0.49609383940696716,
+  "share_above_0.05": 0.03815580286168521
+ }
+}

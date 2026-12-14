@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyvla"
+version = "0.1.0"
+description = "A small vision-language-action model trained from scratch, and what it generalizes to"
+requires-python = ">=3.11"
+dependencies = ["numpy", "matplotlib", "mujoco-core[rendering]", "torch"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pyflakes"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
