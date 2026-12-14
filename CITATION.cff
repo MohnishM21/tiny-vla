@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "TinyVLA: a vision-language-action policy trained from scratch"
+authors:
+  - family-names: Murugan
+    given-names: Mohnish
+    affiliation: "Indian Institute of Technology Madras"
+abstract: "A 6.4M-parameter vision-language-action policy trained from scratch in a MuJoCo tabletop"
+repository-code: "https://github.com/MohnishM21/tiny-vla"
+license: MIT
+keywords:
+  - behavior-cloning
+  - imitation-learning
+  - mujoco
+  - pytorch
+  - robot-learning
+  - robotics
+  - transformer
+  - vision-language-action
